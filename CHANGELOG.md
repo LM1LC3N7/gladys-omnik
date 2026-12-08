@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.5] - 2026-12-08
+
 ### Changed
 
 - Trademark notice for Omnik (no logo: the official site could not be read)
@@ -77,7 +79,8 @@ the notes of the version's GitHub Release.
   linear parsing.
 - Guides in English and French, cover image, third-party notices in the image.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-omnik/compare/v0.1.4...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-omnik/compare/v0.1.5...HEAD
+[0.1.5]: https://github.com/LM1LC3N7/gladys-omnik/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-omnik/compare/v0.1.3...v0.1.4
 [0.1.3]: https://github.com/LM1LC3N7/gladys-omnik/compare/v0.1.2...v0.1.3
 [0.1.2]: https://github.com/LM1LC3N7/gladys-omnik/compare/v0.1.1...v0.1.2
