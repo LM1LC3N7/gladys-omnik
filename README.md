@@ -19,6 +19,8 @@ the energy index are those of
 - What is left to check: [TODO.md](TODO.md)
 - Rules for contributors: [CLAUDE.md](CLAUDE.md)
 
+Omnik and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Omnik.
+
 ## Development
 
 ```bash

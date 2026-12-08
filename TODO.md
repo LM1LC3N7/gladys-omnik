@@ -46,6 +46,8 @@
 
 ## Decisions
 
+- Logo/trademark (2026-12-08): no logo, owner not read: https://www.omnik-solar.com/ and https://omnik-solar.com/ answer 403 Forbidden (nginx), so the brand owner and any logo rules are unreadable; generic "their respective owner" notice. To redo if the site becomes readable.
+
 - **Versions**: 0.1.0 set once by hand when leaving the template (package,
   lock file, manifest, image tag `ghcr.io/lm1lc3n7/gladys-omnik:0.1.0`), as
   for the sibling integrations; the Release workflow owns them from now on

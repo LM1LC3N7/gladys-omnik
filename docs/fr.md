@@ -8,6 +8,8 @@ compte.
 la bibliothèque omnikinverter (celle de Home Assistant) et des exemples de ses
 tests. Merci de signaler ce que vous voyez (voir « Retours » plus bas).
 
+Omnik et son logo sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Omnik ni approuvée par Omnik.
+
 ## Ce que vous obtenez
 
 Un appareil Gladys par onduleur, nommé d'après son numéro de série :

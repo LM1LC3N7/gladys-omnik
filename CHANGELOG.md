@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice for Omnik (no logo: the official site could not be read)
+
 ## [0.1.4] - 2026-12-03
 
 ### Security

@@ -8,6 +8,8 @@ without any account.
 omnikinverter library (the one Home Assistant uses) and the examples of its
 tests. Please report what you see (see "Feedback" below).
 
+Omnik and its logo are trademarks of their respective owner. This integration is unofficial and is not affiliated with, endorsed or sponsored by Omnik.
+
 ## What you get
 
 One Gladys device per inverter, named after its serial number:
